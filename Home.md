@@ -1,3 +1,3 @@
-Hallo und herzlich Willkommen auf dem Wiki des Projekts Smart Table! Auf dieser Wiki Page ist die Dokumentation des im Hackathon implementierten Projektes Smart Table abgelegt. Die Dokumentation befasst sich ausschließlich mit Inhalten, die während des Hackathons erarbeitet wurden. Das Projekt Smart Table wurde im Juni 2020 innerhalb eines eintägigen Hackathons, am Herman Hollerith Zentrum, in Böblingen, durchgeführt.
+Hallo und herzlich Willkommen auf dem Wiki des Projekts Smart Table! Auf dieser Wiki Page ist die Dokumentation des im Hackathon implementierten Projektes Smart Table abgelegt. Die Dokumentation befasst sich ausschließlich mit Inhalten, die während des Hackathons erarbeitet wurden. Das Projekt Smart Table wurde im Juni 2020 innerhalb eines eintägigen Hackathons am Herman Hollerith Zentrum, in Böblingen durchgeführt.
 
 
