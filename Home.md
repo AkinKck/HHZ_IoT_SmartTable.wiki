@@ -1,4 +1,4 @@
-Hallo und herzlich Willkommen auf dem Wiki des Projekts "Smart Table"! Auf dieser Wiki-Seite ist die Dokumentation der IoT-Idee Smart Table abgelegt. Das Projekt wurde im Juni 2020 im Rahmen eines eintägigen Hackathons aufgrund der Corona-Pandemie online über Zoom realisiert. Die Dokumentation befasst sich ausschließlich mit Inhalten, die während des Hackathons erarbeitet wurden.
+Hallo und herzlich Willkommen auf dem Wiki des Projekts "Smart Table"! Auf dieser Wiki-Seite ist die Dokumentation der IoT-Idee Smart Table abgelegt. Das Projekt wurde im Juni 2020 im Rahmen eines eintägigen Hackathons aufgrund der Corona-Pandemie online über die Videokonferenz-Lösung "Zoom" realisiert. Die Dokumentation befasst sich ausschließlich mit Inhalten, die während des Hackathons erarbeitet wurden.
 
 ## Inhaltsverzeichnis
 1. [Einleitung](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/1.-Einleitung)
