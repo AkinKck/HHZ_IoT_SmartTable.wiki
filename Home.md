@@ -2,5 +2,7 @@ Hallo und herzlich Willkommen auf dem Wiki des Projekts "Smart Table"! Auf diese
 
 Das Wiki gliedert sich wie folgt:
 * [1. Einleitung](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/1.-Einleitung)
+* [2. Projektidee](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/2.-Projektidee)
+* [3. Teammitglieder & Verantwortlichkeiten](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/2.-Teammitglieder & Verantwortlichkeiten)
 
 
