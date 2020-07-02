@@ -4,5 +4,6 @@ Das Wiki gliedert sich wie folgt:
 * [1. Einleitung](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/1.-Einleitung)
 * [2. Projektidee](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/2.-Projektidee)
 * [3. Teammitglieder & Verantwortlichkeiten](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/3.-Teammitglieder-&-Verantwortlichkeiten)
+* [4. Service Design](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/4.-Service-Design)
 
 
