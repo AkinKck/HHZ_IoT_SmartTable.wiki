@@ -8,6 +8,7 @@ Hallo und herzlich Willkommen auf dem Wiki des Projekts "Smart Table"! Auf diese
 5. [IoT Design Prinzipien](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/5.-IoT-Design-Prinzipien)
 6. [Prototypische Implementierung](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/6.-Prototypische-Implementierung)
 7. [Zusammenfassung & Fazit](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/7.-Zusammenfassung-&-Fazit)
+
 [Präsentation & Erklärvideo](https://github.com/AkinKck/HHZ_IoT_SmartTable/wiki/Präsentation-&-Erklärvideo)
 
 
